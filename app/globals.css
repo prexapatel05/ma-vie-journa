@@ -1,0 +1,140 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* Color Palette - Peach & Brown Theme */
+  --peach-50: rgb(240, 218, 213);   /* #F0DAD5 - Very light peach */
+  --peach-100: rgb(225, 171, 156);  /* #E1AB9C - Light peach */
+  --peach-200: rgb(201, 126, 101);  /* #C97E65 - Medium peach */
+  --peach-300: rgb(152, 94, 74);    /* #985E4A - Reddish-brown */
+  --peach-400: rgb(105, 64, 50);    /* #694032 - Darker reddish-brown */
+  --peach-500: rgb(62, 36, 27);     /* #3E241B - Dark brown */
+  --peach-600: rgb(28, 13, 8);      /* #1C0D08 - Almost black */
+
+  --accent-warm: rgb(201, 126, 101);  /* Medium peach */
+  --accent-cool: rgb(152, 94, 74);    /* Reddish-brown */
+
+  --background: rgb(240, 218, 213);   /* Very light peach background */
+  --foreground: rgb(28, 13, 8);       /* Almost black text */
+  --card: rgb(255, 255, 255);         /* White cards */
+  --card-foreground: rgb(28, 13, 8);  /* Dark text on cards */
+  --popover: rgb(255, 255, 255);      /* White popovers */
+  --popover-foreground: rgb(28, 13, 8); /* Dark text on popovers */
+  --primary: rgb(152, 94, 74);        /* Reddish-brown primary */
+  --primary-foreground: rgb(240, 218, 213); /* Light peach text on primary */
+  --secondary: rgb(225, 171, 156);    /* Light peach secondary */
+  --secondary-foreground: rgb(62, 36, 27); /* Dark brown text on secondary */
+  --muted: rgb(225, 171, 156);        /* Light peach muted */
+  --muted-foreground: rgb(105, 64, 50); /* Darker reddish-brown muted text */
+  --accent: rgb(201, 126, 101);       /* Medium peach accent */
+  --accent-foreground: rgb(28, 13, 8); /* Dark text on accent */
+  --destructive: rgb(220, 38, 38);    /* Red for destructive actions */
+  --destructive-foreground: rgb(255, 255, 255); /* White text on destructive */
+  --border: rgb(225, 171, 156);       /* Light peach borders */
+  --input: rgb(225, 171, 156);       /* Light peach input borders */
+  --ring: rgb(152, 94, 74);          /* Reddish-brown focus ring */
+  --chart-1: rgb(201, 126, 101);     /* Medium peach */
+  --chart-2: rgb(152, 94, 74);       /* Reddish-brown */
+  --chart-3: rgb(105, 64, 50);       /* Darker reddish-brown */
+  --chart-4: rgb(225, 171, 156);     /* Light peach */
+  --chart-5: rgb(62, 36, 27);        /* Dark brown */
+  --radius: 8px;
+  --sidebar: rgb(240, 218, 213);      /* Very light peach sidebar */
+  --sidebar-foreground: rgb(28, 13, 8); /* Dark text on sidebar */
+  --sidebar-primary: rgb(152, 94, 74); /* Reddish-brown sidebar primary */
+  --sidebar-primary-foreground: rgb(240, 218, 213); /* Light text on sidebar primary */
+  --sidebar-accent: rgb(225, 171, 156); /* Light peach sidebar accent */
+  --sidebar-accent-foreground: rgb(62, 36, 27); /* Dark text on sidebar accent */
+  --sidebar-border: rgb(225, 171, 156); /* Light peach sidebar border */
+  --sidebar-ring: rgb(152, 94, 74);  /* Reddish-brown sidebar ring */
+}
+
+.dark {
+  /* Dark mode using darker tones from the palette */
+  --background: rgb(28, 13, 8);        /* Almost black background */
+  --foreground: rgb(240, 218, 213);    /* Very light peach text */
+  --card: rgb(62, 36, 27);             /* Dark brown cards */
+  --card-foreground: rgb(240, 218, 213); /* Light text on cards */
+  --popover: rgb(62, 36, 27);          /* Dark brown popovers */
+  --popover-foreground: rgb(240, 218, 213); /* Light text on popovers */
+  --primary: rgb(201, 126, 101);       /* Medium peach primary */
+  --primary-foreground: rgb(28, 13, 8); /* Dark text on primary */
+  --secondary: rgb(105, 64, 50);       /* Darker reddish-brown secondary */
+  --secondary-foreground: rgb(240, 218, 213); /* Light text on secondary */
+  --muted: rgb(105, 64, 50);           /* Darker reddish-brown muted */
+  --muted-foreground: rgb(225, 171, 156); /* Light peach muted text */
+  --accent: rgb(152, 94, 74);          /* Reddish-brown accent */
+  --accent-foreground: rgb(240, 218, 213); /* Light text on accent */
+  --destructive: rgb(220, 38, 38);     /* Red for destructive actions */
+  --destructive-foreground: rgb(255, 255, 255); /* White text on destructive */
+  --border: rgb(105, 64, 50);          /* Darker reddish-brown borders */
+  --input: rgb(105, 64, 50);           /* Darker reddish-brown input borders */
+  --ring: rgb(201, 126, 101);          /* Medium peach focus ring */
+  --chart-1: rgb(201, 126, 101);       /* Medium peach */
+  --chart-2: rgb(152, 94, 74);         /* Reddish-brown */
+  --chart-3: rgb(225, 171, 156);       /* Light peach */
+  --chart-4: rgb(105, 64, 50);         /* Darker reddish-brown */
+  --chart-5: rgb(240, 218, 213);       /* Very light peach */
+  --sidebar: rgb(62, 36, 27);          /* Dark brown sidebar */
+  --sidebar-foreground: rgb(240, 218, 213); /* Light text on sidebar */
+  --sidebar-primary: rgb(201, 126, 101); /* Medium peach sidebar primary */
+  --sidebar-primary-foreground: rgb(28, 13, 8); /* Dark text on sidebar primary */
+  --sidebar-accent: rgb(105, 64, 50);  /* Darker reddish-brown sidebar accent */
+  --sidebar-accent-foreground: rgb(240, 218, 213); /* Light text on sidebar accent */
+  --sidebar-border: rgb(105, 64, 50);  /* Darker reddish-brown sidebar border */
+  --sidebar-ring: rgb(201, 126, 101);  /* Medium peach sidebar ring */
+}
+
+@theme inline {
+  --font-sans: "Inter", "Geist", "Geist Fallback", system-ui, sans-serif;
+  --font-mono: "Geist Mono", "Geist Mono Fallback", monospace;
+  --font-serif: "Merriweather", "Georgia", serif;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
